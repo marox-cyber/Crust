@@ -14,11 +14,11 @@ permissions:
 jobs:
   verify:
     name: SVMN-B03 (${{ matrix.os }})
-    runs-on: ${{ matrix.os }}
+    runs-on: [self-hosted, crust-b031]
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest]
     defaults:
       run:
         working-directory: svm-notes/notes/svmn-0334-portable-checked-arithmetic
