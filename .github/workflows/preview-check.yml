@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   offline:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, crust-b031]
     strategy:
       matrix:
         python: ["3.10", "3.12"]

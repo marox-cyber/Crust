@@ -23,7 +23,7 @@ jobs:
     # Only ever writes to the default branch. Pull request events just refresh
     # metadata; fork PRs get a read-only token and never commit.
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 10
     permissions:
       contents: write

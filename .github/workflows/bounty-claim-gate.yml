@@ -74,7 +74,7 @@ jobs:
   verify:
     # Only check out default branch code; never check out untrusted PR refs.
     if: github.event_name != 'issue_comment' || contains(github.event.comment.body, '/verify-claim')
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 5
     permissions:
       contents: read

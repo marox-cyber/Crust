@@ -37,7 +37,7 @@ concurrency:
 jobs:
   plan:
     if: github.event_name != 'schedule' || github.repository == 'Solizardking/Crust'
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 10
     outputs:
       transactions: ${{ steps.plan.outputs.transactions }}
@@ -66,7 +66,7 @@ jobs:
 
   load:
     needs: plan
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 20
     strategy:
       fail-fast: false
@@ -100,7 +100,7 @@ jobs:
 
   search:
     needs: plan
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -126,7 +126,7 @@ jobs:
 
   gate:
     needs: [plan, load, search]
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -163,7 +163,7 @@ jobs:
       always() && github.repository == 'Solizardking/Crust' && github.ref == 'refs/heads/main'
       && github.event_name != 'pull_request'
       && (needs.gate.result == 'success' || needs.gate.result == 'failure')
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 10
     permissions:
       contents: write

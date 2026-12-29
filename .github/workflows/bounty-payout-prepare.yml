@@ -17,7 +17,7 @@ concurrency:
 jobs:
   prepare:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 5
     environment: bounty-review
     steps:

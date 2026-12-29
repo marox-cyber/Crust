@@ -52,7 +52,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 10
     permissions:
       contents: read
@@ -94,7 +94,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, crust-b031]
     timeout-minutes: 20
     environment: solana-${{ inputs.cluster }}
     permissions:
