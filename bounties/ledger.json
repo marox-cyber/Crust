@@ -3393,12 +3393,12 @@
       "labels": [
         "bounty"
       ],
-      "comments": 17,
-      "updated_at": "2026-12-25T19:15:14Z",
+      "comments": 18,
+      "updated_at": "2026-12-28T16:41:43Z",
       "last_comment": {
-        "author": "BobAshfordWorks",
-        "created_at": "2026-12-25T19:15:14Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8074342221"
+        "author": "franklin52448-max",
+        "created_at": "2026-12-28T16:41:43Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8157247521"
       },
       "linked_prs": [
         {
@@ -3421,6 +3421,20 @@
           "state": "open",
           "url": "https://github.com/Solizardking/crust-svm/pull/15",
           "author": "1032311094"
+        },
+        {
+          "number": 22,
+          "title": "Cross-platform reproduction & leanchecker audit (0.25 SOL)",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/22",
+          "author": "arogee88"
+        },
+        {
+          "number": 26,
+          "title": "SVM-EVIDENCE-01: local evidence review of the #24 inventory and the #8 proof assumptions",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/26",
+          "author": "chenyiheng162-byte"
         }
       ]
     },
@@ -3490,6 +3504,13 @@
           "state": "merged",
           "url": "https://github.com/Solizardking/crust-svm/pull/17",
           "author": "TANGJIE-0212"
+        },
+        {
+          "number": 21,
+          "title": "New real-world .crust program with proved ensures & LiteSVM replay (0.25",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/21",
+          "author": "arogee88"
         }
       ]
     },
@@ -3500,12 +3521,12 @@
       "labels": [
         "bounty"
       ],
-      "comments": 17,
-      "updated_at": "2026-12-25T16:28:48Z",
+      "comments": 19,
+      "updated_at": "2026-12-28T16:40:44Z",
       "last_comment": {
-        "author": "BobAshfordWorks",
-        "created_at": "2026-12-25T16:28:48Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/6#issuecomment-8071116790"
+        "author": "franklin52448-max",
+        "created_at": "2026-12-28T16:40:44Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/6#issuecomment-8157220629"
       },
       "linked_prs": [
         {
@@ -3521,6 +3542,20 @@
           "state": "closed",
           "url": "https://github.com/Solizardking/crust-svm/pull/14",
           "author": "devtino2605"
+        },
+        {
+          "number": 18,
+          "title": "Add reproducible boundary tests and four-program SBF benchmark",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/18",
+          "author": "zxc583700871"
+        },
+        {
+          "number": 20,
+          "title": "Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 S",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/20",
+          "author": "arogee88"
         }
       ]
     },
@@ -3531,14 +3566,22 @@
       "labels": [
         "bounty"
       ],
-      "comments": 8,
-      "updated_at": "2026-12-24T20:16:49Z",
+      "comments": 10,
+      "updated_at": "2026-12-29T19:48:10Z",
       "last_comment": {
         "author": "Solizardking",
-        "created_at": "2026-12-24T20:16:49Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8045163810"
+        "created_at": "2026-12-29T19:48:09Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8197818086"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "number": 19,
+          "title": "Close one core PR #2 limit (optimizer speedup, u128, or duplicate accoun",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/19",
+          "author": "arogee88"
+        }
+      ]
     },
     "1113": {
       "title": "[Bounty] CV-EVID-02: Checkpoint and recovery receipt review (0.25 SOL)",
