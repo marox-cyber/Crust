@@ -81,6 +81,7 @@ jobs:
           python -m native.payment_preflight "$RUNNER_TEMP/payment.so" --cluster local > "$RUNNER_TEMP/payment.json"
           python -m native.reference_differential | tee "$RUNNER_TEMP/checked-debit.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         with:
           name: crust-native-replay-${{ matrix.runner }}
           path: |

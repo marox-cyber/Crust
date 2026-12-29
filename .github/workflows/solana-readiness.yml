@@ -52,6 +52,7 @@ jobs:
           python -m unittest -v tests.test_solana_practice
           python -m native.solana_practice --out "$RUNNER_TEMP/solana-readiness/practice.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: solana-readiness

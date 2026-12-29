@@ -86,6 +86,7 @@ jobs:
           (cd dist && sha256sum program.so | tee program.so.sha256)
           echo "sha256=$(cut -d' ' -f1 dist/program.so.sha256)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        continue-on-error: true
         with:
           name: program-${{ github.run_id }}
           path: dist/*
@@ -179,6 +180,7 @@ jobs:
       - name: Upload the deployment receipt
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        continue-on-error: true
         with:
           name: crust-solana-${{ inputs.cluster }}-${{ github.run_id }}
           path: dist/*

@@ -38,18 +38,21 @@ jobs:
       - name: Baseline, differential run and proofs
         run: fixtures/crust-c/baseline.sh "$RUNNER_TEMP/crust-c"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-c-reference
           path: ${{ runner.temp }}/crust-c/reference
           retention-days: 7
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-c-refuted
           path: ${{ runner.temp }}/crust-c/refuted
           retention-days: 7
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-c-unproved

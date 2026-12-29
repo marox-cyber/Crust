@@ -93,6 +93,7 @@ jobs:
           mkdir -p results
           python -m native.bench_loop load --transactions "$TOTAL" --shards "$SHARDS" --index "$INDEX" --seed "$SEED" > "results/load-$INDEX.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         with:
           name: bench-load-${{ matrix.shard }}
           path: results/
@@ -119,6 +120,7 @@ jobs:
           mkdir -p results
           python -m native.bench_loop search > results/search.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         with:
           name: bench-search
           path: results/
@@ -149,6 +151,7 @@ jobs:
           set -euo pipefail
           python -m native.bench_loop gate --results results --transactions "$TOTAL" --markdown "$GITHUB_STEP_SUMMARY" | tee report.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-benchmark-loop

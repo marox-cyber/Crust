@@ -55,6 +55,7 @@ jobs:
       - name: Upload verified E2B runtime receipt
         if: always() && hashFiles('e2b-out/runtime-receipt.json') != ''
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        continue-on-error: true
         with:
           name: crust-e2b-receipt-${{ github.run_id }}
           path: e2b-out/*

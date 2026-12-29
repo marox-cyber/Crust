@@ -48,6 +48,7 @@ jobs:
         run: |
           for example in payments token-accounting agent-policy; do node "sdk/typescript/examples/$example.ts"; done
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        continue-on-error: true
         if: always()
         with:
           name: acceptance-${{ matrix.os }}-${{ matrix.python }}

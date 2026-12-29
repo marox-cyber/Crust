@@ -56,6 +56,7 @@ jobs:
       - name: Run the axioms gate (no sorryAx)
         run: python3 tools/lean_axioms_gate.py --report-file lean-axioms-report.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        continue-on-error: true
         if: always()
         with:
           name: lean-axioms-report

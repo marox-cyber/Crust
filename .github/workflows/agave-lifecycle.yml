@@ -46,6 +46,7 @@ jobs:
           python -m native.agave_lifecycle --validator "$RUNNER_TEMP/solana-release/bin/solana-test-validator" \
             --log-dir "$RUNNER_TEMP/ctc1-agave-logs" | tee "$RUNNER_TEMP/ctc1-agave-receipt.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-agave-lifecycle

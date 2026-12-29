@@ -63,6 +63,7 @@ jobs:
           python -m unittest tests.test_x402_release -v
           python -m crustcli x402-preview --out-dir "$RUNNER_TEMP/x402-preview"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: x402-release-preview

@@ -54,6 +54,7 @@ jobs:
             cmp native/receipts/finance-full-14-op-nightly.json "$RUNNER_TEMP/crust-finance/nightly.json"
           fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         if: always()
         with:
           name: crust-finance-regression

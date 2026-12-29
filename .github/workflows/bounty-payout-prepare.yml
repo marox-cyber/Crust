@@ -34,6 +34,7 @@ jobs:
           python3 scripts/bounty_prepare.py bounty/approved-claim.json \
             --sha256 "$CLAIM_SHA256" --out "$RUNNER_TEMP/bounty-review.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        continue-on-error: true
         with:
           name: bounty-review-only
           path: ${{ runner.temp }}/bounty-review.json
